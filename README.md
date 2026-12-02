@@ -24,6 +24,5 @@ pip install -r requirements.txt
 ※ display() を使用するため、Jupyter Notebook環境での実行を推奨します。
 
 ## 今後の改善予定
-- 得点状況をヒートマップで可視化
 - 実際の卓球ルールへの対応
 - 得点状況に応じた勝利確率の分析
